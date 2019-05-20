@@ -1,7 +1,7 @@
 # Deegree 
 De wms/wfs lagen die gebruikt worden in de ca-webapp zijn Contractpercelen en Kadastrale percelen.
 De wms-lagen worden geleverd door resp `v_app_contr_perc_contr_en_gebr` en `v_app_kad_percelen`. De laatste is direct ook de basis voor het wfs featureType. Voor de contractpercelen wfs featureType wordt de tabel `app_contract_gebruiker_env`.
-Als het goed is zijn deze featureTypes, lagen, stylen en themes al aangemaakt tijdens de installatie van CA3 door EJM. Controleer of de wms/wfs GetCapabilities deze lagen en FeatureTypes bevat. Zo ja, dan is Deegree gereed. Zo nee, lees dan verder hieronder bij 'Update van bestaande installatie'.
+Als het goed is zijn deze featureTypes, lagen, stylen en themes al aangemaakt tijdens de installatie van CA3 door EJM. Controleer of de [wms](http://localhost:8080/crs-deegree-webservices/services?service=WMS&request=GetCapabilities)/[wfs](http://localhost:8080/crs-deegree-webservices/services?service=WFS&version=1.1.0&request=GetCapabilities) GetCapabilities deze lagen en FeatureTypes bevat. Zo ja, dan is Deegree gereed. Zo nee, lees dan verder hieronder bij 'Update van bestaande installatie'.
 
 ## Update van bestaande installatie
 Zijn de bestanden niet tijdens de installatie aangemaakt, kopieer dan de volgende bestanden uit de release naar de installatie:
