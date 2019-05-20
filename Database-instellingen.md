@@ -5,7 +5,7 @@ Voor het goed functioneren van de CA-Webapp moet een aantal aanpassingen gemaakt
 ## Beschikbaarheid
 In de documenten map staat per contract(nummer) alle bijbehorden documenten. Deze map moet op het pad beschikbaar zijn, zoals in de CA3 applicatie is ingesteld (Extra/Opties/Basismap Documenten). Deze locatie is ook te vinden in de view v_app_config. 
 ## Toegang
-Ga naar de services van windows en zoek de service “SQL Server (<Instancenaam>)”. Open hiervan de eigenschappen en daarna het tabblad “Aanmelden”. Zorg dat dit account ook lees-toegang heeft tot de map waarin de documenten staan. Ook de onderliggende mappen en bestanden moeten toegankelijk zijn. Als het goed is kan de database nu bij de documenten.
+Ga naar de services van windows en zoek de service “SQL Server (\<Instancenaam>)”. Open hiervan de eigenschappen en daarna het tabblad “Aanmelden”. Zorg dat dit account ook lees-toegang heeft tot de map waarin de documenten staan. Ook de onderliggende mappen en bestanden moeten toegankelijk zijn. Als het goed is kan de database nu bij de documenten.
 Controleer dit door de Stored Procedure 'sp_app_getContractDocumenten' uit te voeren. Kies voor 'value' dan wel een contractnummer met een document.
 
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/db/user-services.png)
