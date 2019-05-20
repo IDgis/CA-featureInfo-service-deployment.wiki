@@ -4,14 +4,14 @@ De applicatie wordt geïnstalleerd op de server waar ook al het geoide-ca compon
 
 # Configureren van de service
 Acties:
-– vul het bestand application.properties met de juiste waarden:
+* vul het bestand application.properties met de juiste waarden:
 
 Het bestand “application.properties” bevat de instellingen voor de service zelf. Plaats dit bestand in de installatie map. Bij een eerste installatie wordt dit bestand meegeleverd. Is de service al geïnstalleerd en wil je een nieuwere versie installeren, gebruik dan de application.properties van de vorige versie. Controleer deze wel. 
 Vul in het bestand de juiste gegevens van de database in. Vul ook de url in, waarop de services van buitenaf te bereiken is. Het laatste deel is ook de alias van de virtuele directory die ingesteld wordt in IIS. 
 
 # Configureren van de installatie
 Acties:
-– vul het bestand ca-install.conf met de juiste waarden:
+* vul het bestand ca-install.conf met de juiste waarden:
 ```
 SERVICE_NAME_=CA-FeatureInfo-Service
 JAR_LOCATION_=c:\geoide-ca\CA-FeatureInfo-Service-1.0.2
@@ -37,7 +37,7 @@ CONFIG_FILE_=application.properties
 
 # Installatie als Windows Service
 Acties:
-– Voer als beheerder het installatiescript uit: ‘install-ca-service.bat’.
+* Voer als beheerder het installatiescript uit: ‘install-ca-service.bat’.
 
 Het installeren van een windows service werkt met het programma ‘nssm’. Dit programma vind je in de installatie map. Er is een *.bat gemaakt wat de daadwerkelijke installatie verzorgt. Zorg ervoor dat je dit script aanroept als administrator. 
 Na het configureren (zie vorige twee hoofdstukken) kun je een windows service maken door het script ‘install-ca-service.bat’ uit te voeren als administrator. Klik daarvoor met de rechtermuisknop op het script en kies “Run as administrator”. 
