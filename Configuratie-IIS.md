@@ -4,18 +4,26 @@ Daarnaast moet er een virtuele directory worden aangemaakt om de documenten besc
 
 Geef de domeinnaam waaronder IIS via het internet bereikbaar is, door aan IDgis. IDgis heeft deze nodig om de gebruikers van de CA-Webapp toegang te verlenen tot de services.
 
-# Reverse proxy instellingen
-Start IIS Manager en ga naar de juiste ‘site’ (bv. Default Web Site). Klik daar op ‘URL Rewrite’. Mocht deze module nog niet aanwezig zijn, installeer dan de module ‘Application request routing’ en daarna de module ‘url-rewrite’. 
+## Reverse proxy instellingen
+
+Start IIS Manager en ga naar de juiste ‘site’ (bv. Default Web Site). Klik daar op ‘URL Rewrite’. 
+
+---
+Mocht deze module nog niet aanwezig zijn, installeer dan de module ‘Application request routing’ en daarna de module ‘url-rewrite’. 
 Dit kan via de volgende twee links (na installatie IIS manager opnieuw openen):
 * https://www.iis.net/downloads/microsoft/application-request-routing 
-* https://www.iis.net/downloads/microsoft/url-rewrite 
+* https://www.iis.net/downloads/microsoft/url-rewrite
+---
 
-
+![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-url-rewrite.png)
 
 Klik in het rechtervenster op ‘Add Rules(s)...’ en dan ‘Reverse Proxy’. 
 
+https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-reverse-proxy.png
+
 Vul bij ‘Inbound Rules’  “localhost” in en klik op ‘ok’. Uiteindelijk moeten er twee rules worden toegevoegd, één voor de ogc-service en één voor de featureInfo-service. 
 
+![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-add-rule.png)
 
 Er is nu een regel aangemaakt. Deze gaan we aanpassen. Selecteer daarvoor de zojuist aangemaakt regel en klik in het rechter venster op ‘Edit’.
 
@@ -26,8 +34,8 @@ Scroll daarna naar beneden om de Rewrite action aan te passen. Verander de ‘Re
 Vervang <port> door het poortnummer waar de services op draait. Dit is 7070 voor de featureInfo-service en 8080 voor de ogc-services.
 Vervang <nr> door een 0 (bij ogc) of een 1 (bij featureInfo). Dit zorgt ervoor dat bij 0 ook de items na de eerste ‘/’ worden doorgestuurd. Bij een 1 gebeurt dit niet. Klik in rechterkolom o Apply om de wijzigingen door te voeren.
 
-
-
+![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-pattern.png)
+![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-action.png)
 # Virtuele directory
 Klik in het linkervenster met de rechtermuisknop op de website (in het voorbeeld ‘Default Web Site) en klik op ‘Add Virtual Directory’. Als ‘Alias’ geef je een logische naam op (bv. “ca-docs”). Deze naam wordt ook gebruikt in de ‘application.properties’ van de featureInfo-service (zie de installatie instructie van de featureInfo-service). Geef bij ‘Physical path’ de root-map op waarin alle documenten (per contractnummer) staan. Het IIS account moet dus ook toegang hebben tot deze documenten.
 
