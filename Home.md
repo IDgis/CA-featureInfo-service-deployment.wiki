@@ -33,16 +33,16 @@ Toevoegen aan bestaande installatie.
 # WFS
 Open het bestand ca_wfs.xml (in C:\geoide-ca-config\crs-deegree-webservices\services) in een tekst editor.
 Onderstaande regels moeten toegevoegd worden onder de bestaande <FeatureStoreId>’s op de regels 8 t/m 12
-
+`
 	<FeatureStoreId>contractpercelen</FeatureStoreId>
 	<FeatureStoreId>contract_gebruiker_env</FeatureStoreId>
 	<FeatureStoreId>kadpercelen_default</FeatureStoreId> 
-
+`
 Sla het bestand daarna weer op.
 
 Het bestand zou er nu zo uit moeten zien:
 
----------------
+`
 [Weggelaten]
 
    <SupportedVersions>
@@ -62,19 +62,19 @@ Het bestand zou er nu zo uit moeten zien:
     <EnableTransactions>true</EnableTransactions>
 
 [Weggelaten]
----------------
+`
 # wms
 
 Open het bestand ca_wms.xml (in C:\geoide-ca-config\crs-deegree-webservices\services) in een tekst editor.
 Onderstaande regel moet toegevoegd worden onder de bestaande <wms:ThemeId> op regel 5
-
+`
 	<wms:ThemeId>ca_mobiel</wms:ThemeId>
-
+`
 Sla het bestand daarna weer op.
 
 Het bestand zou er nu zo uit moeten zien:
 
----------------
+`
 <?xml version="1.0" encoding="UTF-8"?>
 <wms:deegreeWMS xmlns:wms="http://www.deegree.org/services/wms" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dgws="http://www.deegree.org/webservices" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" configVersion="3.2.0" xsi:schemaLocation="http://www.deegree.org/services/wms http://schemas.deegree.org/services/wms/3.2.0/wms_configuration.xsd">
     
@@ -91,5 +91,5 @@ Het bestand zou er nu zo uit moeten zien:
     </wms:FeatureInfoFormats>
     
 </wms:deegreeWMS>
----------------
+`
 
