@@ -12,22 +12,28 @@ Vul in het bestand de juiste gegevens van de database in. Vul ook de url in, waa
 # Configureren van de installatie
 Acties:
 – vul het bestand ca-install.conf met de juiste waarden:
-	SERVICE_NAME_=CA-FeatureInfo-Service
-	JAR_LOCATION_=c:\geoide-ca\CA-FeatureInfo-Service-1.0.2
-	JAR_FILE_=ca-featureinfo-service-1.0.2.jar
-	CONFIG_FILE_=application.properties
+```
+SERVICE_NAME_=CA-FeatureInfo-Service
+JAR_LOCATION_=c:\geoide-ca\CA-FeatureInfo-Service-1.0.2
+JAR_FILE_=ca-featureinfo-service-1.0.2.jar
+CONFIG_FILE_=application.properties
+```
 
 Het bestand met de naam ca-install.conf bevat de instellingen voor de installatie zelf. Plaats dit bestand in de installatie map. Bij een eerste installatie wordt dit bestand meegeleverd. Is de service al geïnstalleerd en wil je een nieuwere versie installeren, gebruik dan de ca-install.conf van de vorige versie. Verander de versie en controleer of de instellingen nog goed zijn. 
 In het bestand zet je onderstaande variabelen. Zorg er voor dat er geen spaties rond de '=' staan.
-	SERVICE_NAME_= de naam zoals de service moet gaan heten
-	JAR_LOCATION_= het pad waar de jar van de service staat
-	JAR_FILE_= de naam van de service jar (tov JAR_LOCATION_)
-	CONFIG_FILE_= het pad naar de configuratie voor de service (tov JAR_LOCATION_)
+```
+SERVICE_NAME_= de naam zoals de service moet gaan heten
+JAR_LOCATION_= het pad waar de jar van de service staat
+JAR_FILE_= de naam van de service jar (tov JAR_LOCATION_)
+CONFIG_FILE_= het pad naar de configuratie voor de service (tov JAR_LOCATION_)
+```
 Voorbeeld:
-	SERVICE_NAME_=CA-FeatureInfo-Service
-	JAR_LOCATION_=c:\geoide-ca\CA-FeatureInfo-Service-1.0.2
-	JAR_FILE_=ca-featureinfo-service-1.0.2.jar
-	CONFIG_FILE_=application.properties
+```
+SERVICE_NAME_=CA-FeatureInfo-Service
+JAR_LOCATION_=c:\geoide-ca\CA-FeatureInfo-Service-1.0.2
+JAR_FILE_=ca-featureinfo-service-1.0.2.jar
+CONFIG_FILE_=application.properties
+```
 
 # Installatie als Windows Service
 Acties:
@@ -40,6 +46,7 @@ Mocht de service nog niet bestaan, dan geeft het verwijderen een foutmelding. Kl
 
 # Test de installatie met:
 http://localhost:7070/featureInfo?x=1&y=1
+
 Dit zou het volgende resultaat moeten opleveren (waarbij <Random String> een guid is.):
 ```{“Idgis_Content”:{}, “Idgis_Opmaak”:”v-table”, “Idgis_Collapsed”:true, “Idgis_Collapsable”:true, “Idgis_Guid”:”<RANDOM STRING>”}```
 
