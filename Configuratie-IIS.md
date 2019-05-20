@@ -32,10 +32,11 @@ Voor de ogc-services is dat “^ca-ogc/(.*)”. Voor de featureInfo-service is d
 
 Scroll daarna naar beneden om de Rewrite action aan te passen. Verander de ‘Rewrite URL’ naar “http://localhost:<port>/{R:<nr>}”. 
 Vervang <port> door het poortnummer waar de services op draait. Dit is 7070 voor de featureInfo-service en 8080 voor de ogc-services.
-Vervang <nr> door een 0 (bij ogc) of een 1 (bij featureInfo). Dit zorgt ervoor dat bij 0 ook de items na de eerste ‘/’ worden doorgestuurd. Bij een 1 gebeurt dit niet. Klik in rechterkolom o Apply om de wijzigingen door te voeren.
+Vervang <nr> door een 0 (bij ogc) of een 1 (bij featureInfo). Dit zorgt ervoor dat bij 0 ook de items na de eerste ‘/’ worden doorgestuurd. Bij een 1 gebeurt dit niet. Klik in rechterkolom op Apply om de wijzigingen door te voeren.
 
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-pattern.png)
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-action.png)
+
 # Virtuele directory
 Klik in het linkervenster met de rechtermuisknop op de website (in het voorbeeld ‘Default Web Site) en klik op ‘Add Virtual Directory’. Als ‘Alias’ geef je een logische naam op (bv. “ca-docs”). Deze naam wordt ook gebruikt in de ‘application.properties’ van de featureInfo-service (zie de installatie instructie van de featureInfo-service). Geef bij ‘Physical path’ de root-map op waarin alle documenten (per contractnummer) staan. Het IIS account moet dus ook toegang hebben tot deze documenten.
 
@@ -49,4 +50,4 @@ Voeg in het venster van ‘IP Address and Domain Restrictions’ een allow entry
 
 Zorg er wel voor dat de allow boven de deny staat. Klik daarvoor in het rechterdeel op ‘View Ordered List’ en pas de instellingen zo nodig aan.
 
-
+![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/ip-blokkade-virtuele-directory.png)
