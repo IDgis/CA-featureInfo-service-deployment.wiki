@@ -89,3 +89,4 @@ Het bestand zou er nu zo uit moeten zien:
 </wms:deegreeWMS>
 ```
 Herstart de geoide services om de wijzigingen door te voeren.
+Conroleer de wms en wfs GetCapabilities en de logs om te kijken of de lagen en featureTypes nu wel aanwezig zijn.
