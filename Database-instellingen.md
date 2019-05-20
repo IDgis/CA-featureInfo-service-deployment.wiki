@@ -12,7 +12,7 @@ Controleer dit door de Stored Procedure 'sp_app_getContractDocumenten' uit te vo
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/db/user-directory.png)
 
 # SQL script kopieren
-Zorg dat het sql-script 'geoide-vfp/sql/refresh_table_app_contract_gebruiker_env.sql' uit de release van geoide-vfp gekopieerd wordt naar de installatie map van de ca-featureInfo-service. Dit script wordt uitgevoerd door de taakplanner om een tabel in de database te vullen.
+Zorg dat het sql-script 'geoide-vfp/sql/refresh_table_app_contract_gebruiker_env.sql' uit de release van [geoide-vfp](https://github.com/IDgis/geoide-vfp/releases) gekopieerd wordt naar de installatie map van de ca-featureInfo-service. Dit script wordt uitgevoerd door de taakplanner om een tabel in de database te vullen.
 
 # Taak aanmaken in taakplanner
 Open de windows taakplanner. Klik in het rechterdeel op ‘Taak maken...’ om een nieuwe taak te maken. 
