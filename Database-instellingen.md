@@ -1,5 +1,5 @@
 # Inleiding
-Voor het goed functioneren van de CA-Webapp moet een aantal aanpassingen gemaakt worden in de database. Als eerste moet het database-account toegang krijgen tot de map met documenten. Daarnaast is er een sql-script dat vanuit de taakplanner moet worden aangeroepen. Dit script zorgt ervoor dat er een tabel gevuld wordt met de juiste gegevens.
+Voor het goed functioneren van de CA-Webapp moet een aantal aanpassingen gemaakt worden in relatie tot de database. Als eerste moet het database-account toegang krijgen tot de map met documenten. Daarnaast is er een sql-script dat vanuit de taakplanner moet worden aangeroepen. Dit script zorgt ervoor dat er een tabel gevuld wordt met de juiste gegevens.
 
 # Database toegang tot documenten map
 ## Beschikbaarheid
