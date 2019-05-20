@@ -4,4 +4,4 @@ Er moet een aantal dingen gedaan worden om de service te laten werken.
 - [Database instellingen](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Database-instellingen)
 - [Deegree instellingen](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Deegree-instellingen)
 - [Installatie featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Installatie-FeatureInfo-service)
-- Configuratie IIS (incl intallatie)
+- [Configuratie IIS (incl intallatie)](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Configuratie-IIS)
