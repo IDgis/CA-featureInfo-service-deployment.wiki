@@ -1,3 +1,5 @@
+<div align="right"><A href="https://github.com/IDgis/geoide-develop/wiki">Geoide-overzicht</A></div> 
+
 De CA-featureInfo-service is een service die vanuit de CA-database een aantal gegevens ophaalt. De gegevens worden in een json-formaat teruggestuurd. De data is zo gestructeerd dat de opmaak erin is verwerkt. Een parser weet zo hoe de data opgemaakt moet worden.
 
 Er moet een aantal dingen gedaan worden om de service te laten werken.
