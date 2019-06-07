@@ -4,7 +4,7 @@ De CA-featureInfo-service is een service die vanuit de CA-database een aantal ge
 
 ### Systeemvereisten
 - CA3
-- IIS 7 of hoger (voor 'url-rewrite').
+- Windows versie: 2008R2, 2012, 2012R2, 2016 met IIS 7 of hoger (voor 'url-rewrite').
 
 ### Installatie/configuratie
 
