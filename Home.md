@@ -10,6 +10,6 @@ De CA-featureInfo-service is een service die vanuit de CA-database een aantal ge
 
 Er moet een aantal dingen gedaan worden om de service te laten werken.
 - [Database instellingen](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Database-instellingen)
-- [Deegree instellingen](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Deegree-instellingen)
+- [deegree instellingen](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/deegree-instellingen)
 - [Installatie featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Installatie-FeatureInfo-service)
 - [Configuratie IIS (incl installatie)](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Configuratie-IIS)
