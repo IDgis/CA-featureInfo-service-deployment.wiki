@@ -1,6 +1,6 @@
 # Inleiding
 Het weergeven van de specifieke contract informatie wordt mogelijk gemaakt door de featureInfo-service. Deze service bevraagt de database en serveert de juiste inhoud als json. 
-De applicatie wordt geïnstalleerd op de server waar ook al het geoide-ca component draait als onderdeel van CA3. De installatie bestaat uit het configureren van twee bestanden en het creëren van een windows service. Gebruik het bestand “CA-FeatureInfo-Service-1.0.2.zip”. Pak deze zip uit in een nieuw aan te maken map (bv ‘CA-FeatureInfo-Service-1.0.2’). Deze map wordt hierna aangeduid met ‘installatie map’. Deze map moet in dezelfde map staan waarin ook geoide-vfp staat. Standaard is dit de map C:/geoide-ca
+De applicatie wordt geïnstalleerd op de server waar ook al het geoide-ca component draait als onderdeel van CA3. De installatie bestaat uit het configureren van twee bestanden en het creëren van een windows service. Gebruik het bestand [``CA-FeatureInfo-Service-1.0.3.zip``](http://148.251.183.26/geoide-installatie/CA-FeatureInfo-Service-1.0.3.zip). Pak deze zip uit in een nieuw aan te maken map (bv ‘CA-FeatureInfo-Service-1.0.3’). Deze map wordt hierna aangeduid met ‘installatie map’. Deze map moet in dezelfde map staan waarin ook geoide-vfp staat. Standaard is dit de map C:/geoide-vfp
 
 # Configureren van de service
 Acties:
