@@ -4,16 +4,21 @@ Daarnaast moet er een virtuele directory worden aangemaakt om de documenten besc
 
 Geef de domeinnaam waaronder IIS via het internet bereikbaar is, door aan IDgis. IDgis heeft deze nodig om de gebruikers van de CA-Webapp toegang te verlenen tot de services.
 
+## IIS Modules instaleren
+
+Er zijn drie modules nodig in IIS.
+- [IP Address and Domain Restrictions](https://docs.microsoft.com/en-us/iis/configuration/system.webserver/security/ipsecurity/#setup)
+- [application request routing](https://www.iis.net/downloads/microsoft/application-request-routing)
+- [url-rewrite](https://www.iis.net/downloads/microsoft/url-rewrite)
+
+
+Na installatie IIS manager opnieuw openen
+
 ## Reverse proxy instellingen
 
 Start IIS Manager en ga naar de juiste ‘site’ (bv. Default Web Site). Klik daar op ‘URL Rewrite’. 
 
----
-Mocht deze module nog niet aanwezig zijn, installeer dan de module ‘Application request routing’ en daarna de module ‘url-rewrite’. 
-Dit kan via de volgende twee links (na installatie IIS manager opnieuw openen):
-* https://www.iis.net/downloads/microsoft/application-request-routing 
-* https://www.iis.net/downloads/microsoft/url-rewrite
----
+
 
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-url-rewrite.png)
 
