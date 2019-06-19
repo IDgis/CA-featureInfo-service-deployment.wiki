@@ -30,7 +30,7 @@ Er is nu een regel aangemaakt. Deze gaan we aanpassen. Selecteer daarvoor de zoj
 Voor Pattern moeten we het endpoint invullen waarop de services van buiten af bereikbaar zijn. 
 Voor de ogc-services is dat “^ca-ogc/(.*)”. Voor de featureInfo-service is dat “^ca-fi/(.*)”. Maak ook een nieuwe ‘Conditions” aan. De input moet zijn “{REMOTE_ADDR}” en het ‘Pattern’ is “88.99.154.2” . Dit is het IP-adres van de IDgis-server waar de CA-webapp op draait. Heb je meerdere conditions, select dan ‘Match any’ of ‘Match all’, naar gelang wat je wilt.
 
-Scroll daarna naar beneden om de Rewrite action aan te passen. Verander de ‘Rewrite URL’ naar “http://localhost:<port>/{R:<nr>}”. 
+Scroll daarna naar beneden om de Rewrite action aan te passen. Verander de ‘Rewrite URL’ naar ``http://localhost:<port>/{R:<nr>}``. 
 Vervang <port> door het poortnummer waar de services op draait. Dit is 7070 voor de featureInfo-service en 8080 voor de ogc-services.
 Vervang <nr> door een 0 (bij ogc) of een 1 (bij featureInfo). Dit zorgt ervoor dat bij 0 ook de items na de eerste ‘/’ worden doorgestuurd. Bij een 1 gebeurt dit niet. Klik in rechterkolom op Apply om de wijzigingen door te voeren.
 
