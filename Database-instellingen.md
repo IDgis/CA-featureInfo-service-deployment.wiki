@@ -67,9 +67,11 @@ Zet de tijdsduur van ‘Stoppen als deze taak langer duurt dan:’ op 1 uur.
 
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/db/task-settings.png)
 
+### Controle
+
 - beschikbaarheid en toegang tot documenten map
 - controleer views en stored procedure
--- De views komen mee met de installatie van CA3 door EJM. 
-Er wordt dan ook een Stored procedure geinstalleerd. Als de docu map er is, controleer dan met de stored procedure of deze een lijst met documenten (van een contractnummer) oplevert.
+- De views komen mee met de installatie van CA3 door EJM. 
+- Er wordt dan ook een Stored procedure geinstalleerd. Als de docu map er is, controleer dan met de stored procedure of deze een lijst met documenten (van een contractnummer) oplevert.
 - taakplanner om tabel up to date te houden.
--- 
+
