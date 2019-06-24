@@ -24,7 +24,7 @@ Start IIS Manager en ga naar de juiste ‘site’ (bv. Default Web Site). Klik d
 
 Klik in het rechtervenster op ‘Add Rules(s)...’ en dan ‘Reverse Proxy’. 
 
-https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-reverse-proxy.png
+![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/IIS/reverse-proxy-reverse-proxy.png)
 
 Vul bij ‘Inbound Rules’  “localhost” in en klik op ‘ok’. Uiteindelijk moeten er twee rules worden toegevoegd, één voor de ogc-service en één voor de featureInfo-service. 
 
