@@ -16,12 +16,4 @@ De installatie van de CA-webapp bestaat uit vier onderdelen.
 
 3. De ca-webapp vraagt informatie uit de database op via de featureInfo services. De service vereist Java 8 en draait default op poort 7070. Deze service heeft toegang nodig tot de CA-database. De installatie staat in de [wiki](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Installatie-FeatureInfo-service).
 
-4. De geoide-vfp-service, de featureInfo-service en de documenten moeten beschikbaar zijn van buitenaf over een https-verbinding. Er moet dus een url beschikbaar zijn waarop de map en services beschikbaar zijn. Een lokale IIS installatie die requests op ```https://<url>/ca-fi/```, ```https://<url>/crs-deegree-webservices/``` en  ```https://<url>/ca-docs/``` doorstuurt naar de lokale services werkt goed. Het beschikbaar maken van de map met documenten en het doorsturen wordt beschreven in de [wiki pagina voor IIS](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Configuratie-IIS). 
-
-
-
-Er moet een aantal dingen gedaan worden om de service te laten werken.
-- [Database instellingen](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Database-instellingen)
-- [deegree instellingen](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/deegree-instellingen)
-- [Installatie featureInfo-service](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Installatie-FeatureInfo-service)
-- [Configuratie IIS (incl installatie)](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Configuratie-IIS)
+4. De geoide-vfp-service, de featureInfo-service en de documenten moeten beschikbaar zijn van buitenaf over een https-verbinding. Er moet dus een url beschikbaar zijn waarop de map en services beschikbaar zijn. IDgis gaat uit van een lokale IIS installatie die requests op ```https://<url>/ca-fi/```, ```https://<url>/crs-deegree-webservices/``` en  ```https://<url>/ca-docs/``` doorstuurt naar de lokale services. Het beschikbaar maken van de map met documenten en het doorsturen wordt beschreven in de [wiki pagina voor IIS](https://github.com/IDgis/CA-featureInfo-service-deployment/wiki/Configuratie-IIS). Voor installatie van IIS 
