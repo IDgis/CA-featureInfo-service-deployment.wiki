@@ -33,7 +33,7 @@ Vul bij ‘Inbound Rules’  “localhost” in en klik op ‘ok’. Uiteindelij
 Er is nu een regel aangemaakt. Deze gaan we aanpassen. Selecteer daarvoor de zojuist aangemaakt regel en klik in het rechter venster op ‘Edit’.
 
 Voor Pattern moeten we het endpoint invullen waarop de services van buiten af bereikbaar zijn. 
-Voor de ogc-services is dat “^crs-deegree-webservices/(.*)”. Dit is gelijk aan de naam van de map in geoide-vfp-config Voor de featureInfo-service is dat “^ca-fi/(.*)”. Maak ook een nieuwe ‘Conditions” aan. De input moet zijn “{REMOTE_ADDR}” en het ‘Pattern’ is “88.99.154.2” . Dit is het IP-adres van de IDgis-server waar de CA-webapp op draait. Heb je meerdere conditions, select dan ‘Match any’ of ‘Match all’, naar gelang wat je wilt.
+Voor de ogc-services is dat “^crs-deegree-webservices/(.*)”. Dit is gelijk aan de naam van de map in geoide-vfp-config Voor de featureInfo-service is dat “^ca-fi/(.*)”. Maak ook een nieuwe ‘Conditions” aan. De input moet zijn “{REMOTE_ADDR}” en het ‘Pattern’ is “88.99.154.2 (oud)” / "78.46.104.227 (nieuw)" . Dit is het IP-adres van de IDgis-server waar de CA-webapp op draait. Heb je meerdere conditions, select dan ‘Match any’ of ‘Match all’, naar gelang wat je wilt.
 
 Scroll daarna naar beneden om de Rewrite action aan te passen. Verander de ‘Rewrite URL’ naar ``http://localhost:<port>/{R:<nr>}``. 
 Vervang <port> door het poortnummer waar de services op draait. Dit is 7070 voor de featureInfo-service en 8080 voor de ogc-services.
@@ -51,7 +51,7 @@ Klik in het linkervenster met de rechtermuisknop op de website (in het voorbeeld
 Er is een IP-blokkade nodig op de virtuele directory die alle IP-adressen behalve die van de IDgis-server blokkeert.
 Selecteer daarvoor in het linkerdeel de virtuele directory onder de website. Klik als het nodig is op het driehoekje om de virtuele directory uit te klappen. Dubbelklik daarna in het middelste venster op ‘IP Address and Domain Restrictions’. Mocht deze module niet aanwezig zijn, installeer deze dan via de Web Platform Installer. De module heet ‘IIS: IP and Domain Restrictions’. Om de module na installeren te zien moet IIS manager opnieuw geopend worden.
 
-Voeg in het venster van ‘IP Address and Domain Restrictions’ een allow entry toe via ‘Add Allow Entry...’. Vul bij ‘pecific IP address’ het ip-adres van de Idgis-server in: 88.99.154.2. Voeg daarnaast ook een deny entry toe. Gebruik daarvoor een ‘IP address range’ van 0.0.0.0 met een range van 0.0.0.0 
+Voeg in het venster van ‘IP Address and Domain Restrictions’ een allow entry toe via ‘Add Allow Entry...’. Vul bij ‘pecific IP address’ het ip-adres van de Idgis-server in: 88.99.154.2 / 78.46.104.227 (nieuw). Voeg daarnaast ook een deny entry toe. Gebruik daarvoor een ‘IP address range’ van 0.0.0.0 met een range van 0.0.0.0 
 
 Zorg er wel voor dat de allow boven de deny staat. Klik daarvoor in het rechterdeel op ‘View Ordered List’ en pas de instellingen zo nodig aan.
 
