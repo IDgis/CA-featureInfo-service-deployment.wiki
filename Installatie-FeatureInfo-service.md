@@ -47,7 +47,7 @@ Mocht de service nog niet bestaan, dan geeft het verwijderen een foutmelding. Kl
 # Test de installatie met:
 http://localhost:7070/featureInfo?x=1&y=1
 
-Dit zou het volgende resultaat moeten opleveren (waarbij <Random String> een guid is.):
+Dit zou het volgende resultaat moeten opleveren (waarbij "Random String" een guid is):
 ```{“Idgis_Content”:{}, “Idgis_Opmaak”:”v-table”, “Idgis_Collapsed”:true, “Idgis_Collapsable”:true, “Idgis_Guid”:”<RANDOM STRING>”}```
 
 # Handmatig stoppen er verwijderen van de Service
