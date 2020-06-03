@@ -1,6 +1,6 @@
 # Inleiding
 Het weergeven van de specifieke contract informatie wordt mogelijk gemaakt door de featureInfo-service. Deze service bevraagt de database en serveert de juiste inhoud als json. 
-De applicatie wordt geïnstalleerd op de server waar ook al het geoide-vfp component draait als onderdeel van CA3. De installatie bestaat uit het configureren van twee bestanden en het creëren van een windows service. Gebruik het bestand [``CA-FeatureInfo-Service-1.1.0.zip``](http://148.251.183.26/geoide-installatie/CA-FeatureInfo-Service-1.1.0.zip). Pak deze zip uit in een nieuw aan te maken map (bv ‘CA-FeatureInfo-Service-1.1.0’). Deze map wordt hierna aangeduid met ‘installatie map’. Deze map moet in dezelfde map staan waarin ook geoide-vfp staat. Standaard is dit de map C:/geoide-vfp
+De applicatie wordt geïnstalleerd op de server waar ook al het geoide-vfp component draait als onderdeel van CA3. De installatie bestaat uit het configureren van twee bestanden en het creëren van een windows service. Gebruik het bestand [``CA-FeatureInfo-Service-2.0.0.zip``](http://148.251.183.26/geoide-installatie/CA-FeatureInfo-Service-2.0.0.zip). Pak deze zip uit in een nieuw aan te maken map (bv ‘CA-FeatureInfo-Service-1.1.0’). Deze map wordt hierna aangeduid met ‘installatie map’. Deze map moet in dezelfde map staan waarin ook geoide-vfp staat. Standaard is dit de map C:/geoide-vfp
 
 # Configureren van de service
 Acties:
@@ -13,9 +13,9 @@ Vul in het bestand de juiste gegevens van de database in. Vul ook de url in, waa
 Acties:
 * vul het bestand ca-install.conf met de juiste waarden:
 ```
-SERVICE_NAME_=CA-FeatureInfo-Service
-JAR_LOCATION_=c:\geoide-ca\CA-FeatureInfo-Service-1.0.2
-JAR_FILE_=ca-featureinfo-service-1.0.2.jar
+SERVICE_NAME_=geoide-featureInfo
+JAR_LOCATION_=c:\geoide-vfp\CA-FeatureInfo-Service-2.0.0
+JAR_FILE_=ca-featureinfo-service-2.0.0.jar
 CONFIG_FILE_=application.properties
 ```
 
@@ -29,9 +29,9 @@ CONFIG_FILE_= het pad naar de configuratie voor de service (tov JAR_LOCATION_)
 ```
 Voorbeeld:
 ```
-SERVICE_NAME_=CA-FeatureInfo-Service
-JAR_LOCATION_=c:\geoide-ca\CA-FeatureInfo-Service-1.0.2
-JAR_FILE_=ca-featureinfo-service-1.0.2.jar
+SERVICE_NAME_=geoide-featureInfo
+JAR_LOCATION_=c:\geoide-vfp\CA-FeatureInfo-Service-2.0.0
+JAR_FILE_=ca-featureinfo-service-2.0.0.jar
 CONFIG_FILE_=application.properties
 ```
 
