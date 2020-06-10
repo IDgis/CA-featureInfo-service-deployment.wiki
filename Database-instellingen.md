@@ -17,14 +17,14 @@ De user moet ook de role sysadmin hebben in de database. Controleer dat ook.
 
 Als het goed is kan de database nu bij de documenten. Controleer dit door de Stored Procedure 'sp_app_getContractDocumenten' uit te voeren. Kies voor 'value' dan wel een contractnummer met een document (zie de map met documenten).
 
-# SQL script kopieren
-Zorg dat het sql-script 'geoide-vfp/sql/refresh_table_app_contract_gebruiker_env.sql' uit de release van [geoide-vfp](https://github.com/IDgis/geoide-vfp/releases) gekopieerd wordt naar de installatie map van de ca-featureInfo-service. Dit script wordt uitgevoerd door de taakplanner om een tabel in de database te vullen.
+# SQL script controleren
+Zorg dat het sql-script 'geoide-vfp-<versie>/sql/refresh_table_app_contract_gebruiker_env.sql' bestaat in de installatie van geoide-vfp. Dit sql-script wordt uitgevoerd door de taakplanner om een tabel in de database te vullen.
 
 # Taak aanmaken in taakplanner
 Open de windows taakplanner. Klik in het rechterdeel op ‘Taak maken...’ om een nieuwe taak te maken. 
 
 ## Algemeen
-In het tabblad algemeen vul je een logische naam (bv ca-mobiel) in. Zet de optie aan dat de gebruiker niet hoeft te zijn aangemeld. De gebruiker moet wel lees-rechten hebben op de installatie map en schrijfrechten op de map waarin de logs komen (zie onder bij ‘acties’).
+In het tabblad algemeen vul je een logische naam (bv geoide-featureInfo-refresh-table) in. Zet de optie aan dat de gebruiker niet hoeft te zijn aangemeld. De gebruiker moet wel lees-rechten hebben op de installatie map en schrijfrechten op de map waarin de logs komen (zie onder bij ‘acties’).
 
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/db/task-create.png)
 
@@ -40,22 +40,22 @@ Sqlcmd kent veel parameters. De hieronder genoemde moeten uiteindelijk in het ve
 -d <Database> (bv CA3)
 -U <User>
 -P <Password>
--o <outputfile>  (bv logs\geoide-refresh-table.log)
+-o <outputfile>  (bv ..\logs\geoide-refresh-table.log)
 -i <inputfile> (refresh_table_app_contract_gebruiker_env.sql)
 
-Het ‘beginnen in’ veld is de directory waar bovengenoemd inputfile staat. Het logbestand (outputfile) is relatief ten opzicht van deze map.
+Het ‘beginnen in’ veld is de directory waar bovengenoemd inputfile staat. Dit is bv C:\geoide-vfp\geoide-vfp-<versie>\sql. Het logbestand (outputfile) is relatief ten opzicht van deze map.
 
 Wat goed werkt is eerst het commando via de terminal/command prompt uitvoeren. Dan zie je de fouten direct. In het aangemaakte logbestand staat bij een goede werking hoeveel rijen aangepast zijn (rows affected). 
 
-Ga hiervoor in een command prompt naar de de map waarin je het sql-script hebt opgeslagen, toe.
+Ga hiervoor in een command prompt naar de de map toe waarin het sql-script staat.
 Voer om te testen bijvoorbeeld het volgende commando uit (controleer wel de parameters):
 
-```sqlcmd -S localhost\MSSQL2014 -d CA3 -U CA3 -P CA3 -o ..\..\logs\geoide-refresh-table.log -i refresh_table_app_contract_gebruiker_env.sql```
+```sqlcmd -S localhost\MSSQL2014 -d CA3 -U CA3 -P CA3 -o ..\logs\geoide-refresh-table.log -i refresh_table_app_contract_gebruiker_env.sql```
 
 Als dit goed gaat kun je de parameters overnemen in de taakplanner. 
 Het parameterveld heeft dan bijvoorbeeld de volgende waarde:
 
-```-S localhost\MSSQL2014 -d CA3 -U CA3 -P CA3 -o ..\..\logs\geoide-refresh-table.log -i refresh_table_app_contract_gebruiker_env.sql```
+```-S localhost\MSSQL2014 -d CA3 -U CA3 -P CA3 -o ..\logs\geoide-refresh-table.log -i refresh_table_app_contract_gebruiker_env.sql```
 
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/db/task-action.png)
 ![](https://github.com/IDgis/CA-featureInfo-service-deployment/blob/master/db/task-action-result.png)
